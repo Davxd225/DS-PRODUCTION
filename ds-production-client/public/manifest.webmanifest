@@ -1,0 +1,18 @@
+{
+  "name": "DS PRODUCTION",
+  "short_name": "DS PRODUCTION",
+  "description": "La boutique DS PRODUCTION.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8f7f4",
+  "theme_color": "#f8f7f4",
+  "icons": [
+    {
+      "src": "/logo-ds-production.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
